@@ -1,0 +1,6 @@
+[submodule "budgetwise-pro"]
+	path = budgetwise-pro
+	url = https://github.com/vat2chance/budgetwise-pro.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/vat2chance/budgetwise-pro-backend.git
