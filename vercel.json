@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "name": "budgetwise-pro",
+  "builds": [
+    {
+      "src": "package.json",
+      "use": "@vercel/next"
+    }
+  ],
+  "env": {
+    "NEXT_PUBLIC_API_URL": "@budgetwise-api-url",
+    "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY": "@budgetwise-stripe-key",
+    "NEXT_PUBLIC_APP_URL": "@budgetwise-app-url"
+  },
+  "functions": {
+    "src/app/api/**/*.ts": {
+      "runtime": "nodejs18.x"
+    }
+  }
+}

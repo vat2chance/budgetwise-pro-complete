@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: budgetwise-pro-backend
+    env: node
+    plan: free
+    buildCommand: npm install && npx prisma generate
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+    healthCheckPath: /health
+    autoDeploy: true
+
+  - type: postgres
+    name: budgetwise-pro-db
+    plan: free
+    ipAllowList: []
+    maxConnections: 10
